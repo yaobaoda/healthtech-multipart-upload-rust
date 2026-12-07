@@ -1,0 +1,19 @@
+# healthtech-multipart-upload-rust
+
+> Async Rust architecture decision record for multipart appointment media intake and patient-safe operational notifications.
+
+## What this repository proves
+
+User outcome: A dependency-free Rust example that makes multipart upload state and patient-safe operational notification content testable.
+Use case: appointment-media-intake
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: rust
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.storage.multipart.create`
+
+Infrai capabilities used: storage.bucket.create, storage.multipart.create, storage.multipart.presign_part, storage.multipart.complete
+Runnable entry points: `src/main.rs`
+Verification sources: README.md local verification
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
